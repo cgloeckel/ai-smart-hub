@@ -20,6 +20,11 @@ Interne Wissensbibliothek des Team KI der Ferdinand Porsche FERNFH: Paper, Vortr
 | `items.json` | Alle Einträge – ein Datensatz pro Zeile |
 | `sync.json` | Status des Ordner-Syncs (Quelle, letzter Lauf) |
 | `logo.svg` | *optional* – liegt hier das offizielle Logo, wird es im Kopfbereich angezeigt |
+| `og-image.png` | Sharing-Bild (1200 × 630) für Link-Vorschauen in Teams, Slack, LinkedIn & Co. |
+| `favicon.svg`, `favicon.ico`, `favicon-32.png` | Favicon in FERNFH-Orange mit KI-Funken |
+| `apple-touch-icon.png`, `icon-512.png` | Icons für Homescreen und App-Kacheln |
+
+Die Link-Vorschau (`og:image`) zeigt auf `https://cgloeckel.github.io/ai-smart-hub/og-image.png` – sie funktioniert, sobald GitHub Pages aktiv ist.
 
 Die Seite lädt `items.json` und `sync.json` per `fetch`. Der Sync muss also nur diese beiden Dateien aktualisieren, `index.html` bleibt unverändert.
 

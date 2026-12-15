@@ -2,6 +2,24 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<link rel="artifact-thumbnail" href="og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#EA580D">
+<meta name="description" content="Paper, Vorträge und Konferenzen zu KI – gelesen, zusammengefasst und für das Team KI der Ferdinand Porsche FERNFH sortiert.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KI-Wissenshub · Team KI">
+<meta property="og:description" content="Paper, Vorträge und Konferenzen zu KI – gelesen, zusammengefasst, fürs Team sortiert.">
+<meta property="og:url" content="https://cgloeckel.github.io/ai-smart-hub/">
+<meta property="og:image" content="https://cgloeckel.github.io/ai-smart-hub/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KI-Wissenshub: orange Fläche mit Titel, daneben ein KI-Funke in einem Netzwerk aus Paper-, Vortrags- und Konferenzkarten">
+<meta property="og:locale" content="de_AT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cgloeckel.github.io/ai-smart-hub/og-image.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KI-Wissenshub</title>
 <meta name="claude:search" content="Interne Wissensbibliothek eines Hochschulteams zu künstlicher Intelligenz: Paper, Vorträge, Konferenzen, Leitfäden und Präsentationen aus einem gemeinsamen Ordner, jeweils mit Kurzfassung, Kernaussagen und Relevanz für die Fernlehre. Man sucht im Volltext, filtert nach Kategorie, Typ, Niveau, Person und Zeitraum, merkt sich Einträge und sieht kommende Konferenztermine. Hochschul-Look in Orange und Schwarz mit schmalen Großbuchstaben-Titeln, eckigen grauen Karten und diagonalen Farbflächen.">
@@ -74,7 +92,7 @@ mark{background:#ffd7bf;color:#000A16;padding:0 1px}
 .tsearch:focus-within{outline:3px solid var(--or);outline-offset:2px}
 .hd{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid light-dark(#e6e6e6,#1d2a40)}
 .hd .wrap{display:flex;align-items:center;gap:6px 28px;flex-wrap:wrap;min-height:58px;padding-block:6px}
-.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1}.brand>span{display:flex;flex-direction:column}.bm{width:40px;height:40px;flex:none}
 .brand b{font:400 30px/1 var(--disp);letter-spacing:.01em}.brand small{font-size:11px;color:var(--mute);margin-top:3px;letter-spacing:.02em}
 .brand img{height:30px;width:auto;margin-bottom:4px}
 .nav{display:flex;gap:2px;overflow-x:auto;order:3;flex:1 1 100%;scrollbar-width:none}
@@ -88,7 +106,7 @@ mark{background:#ffd7bf;color:#000A16;padding:0 1px}
 <div class="top"><div class="wrap"><span><i class="dot"></i><span id="syncTxt">Ordner-Sync wird geladen …</span></span><span class="lbl" style="opacity:.7">Team KI · intern</span>
 <label class="tsearch" for="q0"><input class="q" id="q0" type="search" placeholder="Suchbegriff eingeben …" autocomplete="off" aria-label="Bibliothek durchsuchen"><svg class="i"><use href="#i-search"/></svg></label></div></div>
 <header class="hd"><div class="wrap">
-<a class="brand" href="#top" id="brand" aria-label="KI-Wissenshub, zum Seitenanfang"><b>KI-Wissenshub</b><small>Ferdinand Porsche FERNFH · Team KI</small></a>
+<a class="brand" href="#top" id="brand" aria-label="KI-Wissenshub, zum Seitenanfang"><svg class="bm" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#EA580D"/><path d="M40 0h12a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12h-6z" fill="#000A16"/><path d="M27 9Q29.4 29.6 49 32Q29.4 34.4 27 55Q24.6 34.4 5 32Q24.6 29.6 27 9Z" fill="#fff"/><path d="M53 7Q53.7 13.3 59 14Q53.7 14.7 53 21Q52.3 14.7 47 14Q52.3 13.3 53 7Z" fill="#EA580D"/></svg><span><b>KI-Wissenshub</b><small>Ferdinand Porsche FERNFH · Team KI</small></span></a>
 <nav class="nav" aria-label="Bereiche"><a href="#bibliothek">Bibliothek</a><a href="#neu">Neu im Ordner</a><a href="#termine">Termine</a><a href="#ueberblick">Überblick</a><a href="#ablauf">So funktioniert’s</a></nav>
 <button class="mlb" id="savedBtn" type="button"><span>Merkliste</span><b id="savedN" aria-label="gemerkte Einträge">0</b></button>
 </div></header>
@@ -419,7 +437,7 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 <div class="nlr"><code id="folderPath">Team-Ordner</code><button type="button" id="copyFolder"><svg class="i"><use href="#i-copy"/></svg>Ordnerpfad kopieren</button></div>
 </div></div></section>
 <footer class="ft"><div class="wrap fg">
-<div><a class="brand" href="#top" style="text-decoration:none"><b>KI-Wissenshub</b><small>Ferdinand Porsche FERNFH · Team KI</small></a><p class="sub" style="font-size:14px">Interne Wissensbibliothek zu KI in Lehre, Forschung und Verwaltung. Fehler in einer Zusammenfassung? Kurz im Team-Kanal melden.</p></div>
+<div><a class="brand" href="#top" style="text-decoration:none"><svg class="bm" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#EA580D"/><path d="M40 0h12a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12h-6z" fill="#000A16"/><path d="M27 9Q29.4 29.6 49 32Q29.4 34.4 27 55Q24.6 34.4 5 32Q24.6 29.6 27 9Z" fill="#fff"/><path d="M53 7Q53.7 13.3 59 14Q53.7 14.7 53 21Q52.3 14.7 47 14Q52.3 13.3 53 7Z" fill="#EA580D"/></svg><span><b>KI-Wissenshub</b><small>Ferdinand Porsche FERNFH · Team KI</small></span></a><p class="sub" style="font-size:14px">Interne Wissensbibliothek zu KI in Lehre, Forschung und Verwaltung. Fehler in einer Zusammenfassung? Kurz im Team-Kanal melden.</p></div>
 <div><h4>Bereiche</h4><ul><li><a href="#bibliothek">Bibliothek</a></li><li><a href="#neu">Neu im Ordner</a></li><li><a href="#termine">Termine</a></li><li><a href="#ablauf">So funktioniert’s</a></li></ul></div>
 <div><h4>Themen</h4><ul id="ftCats"></ul></div>
 <div><h4>FERNFH</h4><ul><li><a href="https://www.fernfh.ac.at/" target="_blank" rel="noopener">fernfh.ac.at</a></li><li><a href="https://www.fernfh.ac.at/aktuelles/" target="_blank" rel="noopener">Aktuelles</a></li></ul></div>
@@ -693,7 +711,7 @@ $('#prevN').addEventListener('click',()=>stepN(-1));$('#nextN').addEventListener
 tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')stepN(1);if(e.key==='ArrowLeft')stepN(-1)});
 $('#copyJson').addEventListener('click',()=>copy($('#jsonEx').textContent,'Beispiel kopiert'));
 $('#copyFolder').addEventListener('click',()=>copy(folder||'Team-Ordner','Ordnerpfad kopiert'));
-const logo=new Image();logo.onload=()=>{const b=$('#brand');b.insertAdjacentHTML('afterbegin','<img src="logo.svg" alt="Ferdinand Porsche FERNFH">');b.querySelector('small').textContent='KI-Wissenshub · Team KI';b.querySelector('b').remove()};logo.src='logo.svg';
+const logo=new Image();logo.onload=()=>{const b=$('#brand span');b.insertAdjacentHTML('afterbegin','<img src="logo.svg" alt="Ferdinand Porsche FERNFH">');b.querySelector('small').textContent='KI-Wissenshub · Team KI';b.querySelector('b').remove()};logo.src='logo.svg';
 
 async function load(){
   try{
