@@ -51,9 +51,10 @@ python3 -m http.server 8000
   "source": "PNAS 122 (26), 2025",
   "published": "2025-06",
   "added": "2026-12-09",
-  "addedBy": "Name der Person",
+  "sourceId": "Drive-Datei-ID oder link:<URL>",
+  "driveUrl": "https://drive.google.com/…",
   "url": "https://…",
-  "file": "KI-Wissen/Paper/…pdf",
+  "file": "Dateiname.pdf",
   "summary": "2–3 Sätze Kurzfassung",
   "takeaways": ["Kernaussage 1", "Kernaussage 2", "Kernaussage 3"],
   "relevance": 3,
@@ -82,4 +83,12 @@ Angelehnt an das Erscheinungsbild von [fernfh.ac.at](https://www.fernfh.ac.at/):
 
 ## Nächster Schritt
 
-Automatischer Ordner-Sync: Ein täglich geplanter Lauf liest neue Dateien aus dem Team-Ordner, fasst sie zusammen, ordnet sie ein und aktualisiert `items.json` und `sync.json`.
+## Ordner-Sync
+
+- **Quelle:** Google-Drive-Ordner `ai-smart-hub` (nur für eine freigegebene Gruppe). Dateien direkt in den Ordner, Links als Zeile in der Tabelle `Links` (URL in Spalte A, optional Notiz in Spalte B).
+- **Takt:** viermal täglich als geplante Aufgabe in Claude.
+- **Ablauf:** neue/geänderte Dateien und Links lesen → Kurzfassung, Kernaussagen, Kategorie, Tags, Niveau, Relevanz → `items.json` und `sync.json` aktualisieren → Claude-Seite und dieses Repo aktualisieren. Gelöschte Dateien/Links verschwinden aus dem Hub.
+
+## Anonymität
+
+Der Hub speichert und zeigt nicht, wer etwas abgelegt oder empfohlen hat: kein `addedBy`, keine Drive-Besitzer:innen oder Bearbeiter:innen, interne Dokumente als „Team KI (intern)“. Autor:innen veröffentlichter Quellen (Paper, Vorträge) bleiben genannt.

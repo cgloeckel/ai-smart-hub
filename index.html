@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://cgloeckel.github.io/ai-smart-hub/og-image.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KI-Wissenshub</title>
-<meta name="claude:search" content="Interne Wissensbibliothek eines Hochschulteams zu künstlicher Intelligenz: Paper, Vorträge, Konferenzen, Leitfäden und Präsentationen aus einem gemeinsamen Ordner, jeweils mit Kurzfassung, Kernaussagen und Relevanz für die Fernlehre. Man sucht im Volltext, filtert nach Kategorie, Typ, Niveau, Person und Zeitraum, merkt sich Einträge und sieht kommende Konferenztermine. Hochschul-Look in Orange und Schwarz mit schmalen Großbuchstaben-Titeln, eckigen grauen Karten und diagonalen Farbflächen.">
+<meta name="claude:search" content="Interne Wissensbibliothek eines Hochschulteams zu künstlicher Intelligenz: Paper, Vorträge, Konferenzen, Leitfäden und Präsentationen aus einem gemeinsamen Ordner, jeweils mit Kurzfassung, Kernaussagen und Relevanz für die Fernlehre. Man sucht im Volltext, filtert nach Kategorie, Typ, Niveau und Zeitraum, merkt sich Einträge und sieht kommende Konferenztermine. Hochschul-Look in Orange und Schwarz mit schmalen Großbuchstaben-Titeln, eckigen grauen Karten und diagonalen Farbflächen.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -139,7 +139,7 @@ mark{background:#ffd7bf;color:#000A16;padding:0 1px}
 <label class="sbox" for="q"><svg class="i" style="width:22px;height:22px"><use href="#i-search"/></svg><input class="q" id="q" type="search" placeholder="Thema, Autor:in oder Tag suchen …" autocomplete="off" aria-label="Bibliothek durchsuchen"><a class="go" href="#bibliothek" aria-label="Zur Bibliothek"><span>Bibliothek ansehen</span><svg class="i"><use href="#i-right"/></svg></a></label>
 <p class="hits" id="hits" aria-live="polite"></p>
 <div class="qc" id="quickCats" aria-label="Schnellfilter Kategorien"></div>
-<p class="smp">Beispielinhalte: Quellen echt, Team-Namen und interne Dokumente erfunden – der Ordner-Sync ersetzt sie.</p>
+<p class="smp">Beispielinhalte: Quellen echt, interne Dokumente erfunden – der erste Ordner-Sync ersetzt sie.</p>
 </div>
 <svg class="art" viewBox="0 0 520 420" role="img" aria-label="Schwarzer Ordner, aus dem Paper, Präsentationen, Vorträge und Konferenztermine kommen">
 <ellipse cx="270" cy="392" rx="190" ry="12" fill="#000A16" opacity=".18"/>
@@ -174,7 +174,7 @@ mark{background:#ffd7bf;color:#000A16;padding:0 1px}
 <div class="kp">
 <div class="kc"><div class="ic"><svg class="i"><use href="#i-stack"/></svg></div><b id="sTotal"></b><span>Einträge</span><small>im gemeinsamen Ordner</small></div>
 <div class="kc"><div class="ic"><svg class="i"><use href="#i-spark"/></svg></div><b id="sNew"></b><span>Neu</span><small>in den letzten 7 Tagen</small></div>
-<div class="kc"><div class="ic"><svg class="i"><use href="#i-users"/></svg></div><b id="sPeople"></b><span>Kolleg:innen</span><small>teilen ihr Wissen</small></div>
+<div class="kc"><div class="ic"><svg class="i"><use href="#i-check"/></svg></div><b id="sPeople"></b><span>Hoch relevant</span><small>für unsere Fernlehre</small></div>
 <div class="kc"><div class="ic"><svg class="i"><use href="#i-cal"/></svg></div><b id="sNext"></b><span id="sNextL">Nächster Termin</span><small id="sNextS"></small></div>
 </div>
 </section>
@@ -354,7 +354,7 @@ select{min-height:48px;border:2px solid var(--line);border-radius:999px;backgrou
 <p class="sub">Ein Klick auf einen Balken filtert die Bibliothek.</p>
 <div class="pan">
 <div class="pn"><h3>Themen im Ordner</h3><div id="ovCats"></div></div>
-<div class="pn"><h3>Wer teilt was</h3><div id="ovPeople"></div></div>
+<div class="pn"><h3>Nach Typ</h3><div id="ovPeople"></div></div>
 <div class="pn"><h3>Zuwachs pro Monat</h3><div id="ovMonths"></div></div>
 </div>
 </div>
@@ -387,12 +387,12 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 <ol><li><span><svg class="i"><use href="#i-upload"/></svg></span>Ablegen</li><li><span><svg class="i"><use href="#i-refresh"/></svg></span>Erkennen</li><li><span><svg class="i"><use href="#i-spark"/></svg></span>Lesen & ordnen</li><li><span><svg class="i"><use href="#i-users"/></svg></span>Teilen</li></ol></div>
 <div>
 <h2 class="sh" id="aH">Dein Weg in den Hub – ganz ohne Pflegeaufwand.</h2>
-<p class="sub" style="color:var(--ink)">Niemand muss hier etwas eintragen. Wer etwas Spannendes findet, legt es in den Ordner – den Rest erledigt der tägliche Sync.</p>
+<p class="sub" style="color:var(--ink)">Niemand muss hier etwas eintragen. Wer etwas Spannendes findet, legt es in den Drive-Ordner – den Rest erledigt der Sync, viermal am Tag.</p>
 <div class="acc">
-<details><summary>1. Ablegen<svg class="i"><use href="#i-down"/></svg></summary><div>PDF, PowerPoint oder Word einfach in den Team-Ordner ziehen. Links kommen als <code>.url</code>-Datei oder als eigene Zeile in <code>Links.txt</code>. Ein kurzer Kommentar im Dateinamen hilft, ist aber nicht nötig.</div></details>
-<details><summary>2. Erkennen<svg class="i"><use href="#i-down"/></svg></summary><div>Ein geplanter Sync prüft den Ordner jeden Morgen und findet neue oder geänderte Dateien. Bereits bekannte Inhalte werden nicht doppelt aufgenommen.</div></details>
+<details><summary>1. Ablegen<svg class="i"><use href="#i-down"/></svg></summary><div>PDF, PowerPoint, Word oder Google Docs/Slides in den Drive-Ordner <code>ai-smart-hub</code> ziehen. Links – Websites, Artikel, Videos, Konferenzen – kommen als eigene Zeile in die Tabelle <code>Links</code> im selben Ordner: URL in Spalte A, optional eine Notiz in Spalte B. Zugriff hat nur die freigegebene Gruppe.</div></details>
+<details><summary>2. Erkennen<svg class="i"><use href="#i-down"/></svg></summary><div>Ein geplanter Sync prüft den Ordner viermal täglich und findet neue, geänderte oder gelöschte Dateien und Links. Bereits bekannte Inhalte werden nicht doppelt aufgenommen.</div></details>
 <details><summary>3. Lesen & ordnen<svg class="i"><use href="#i-down"/></svg></summary><div>Claude liest jeden Inhalt und schreibt Kurzfassung und Kernaussagen. Dazu vergibt es Kategorie, Tags, Niveau und eine Einschätzung, wie relevant der Inhalt für unsere Fernlehre ist.</div></details>
-<details><summary>4. Teilen<svg class="i"><use href="#i-down"/></svg></summary><div>Der Eintrag erscheint hier mit „Neu“-Markierung, ist durchsuchbar und lässt sich auf die eigene Merkliste setzen.</div></details>
+<details><summary>4. Teilen – anonym<svg class="i"><use href="#i-down"/></svg></summary><div>Der Eintrag erscheint hier mit „Neu“-Markierung, ist durchsuchbar und lässt sich auf die eigene Merkliste setzen. Der Hub speichert und zeigt nicht, wer etwas abgelegt oder empfohlen hat.</div></details>
 <details><summary>Datenformat für den Ordner-Sync<svg class="i"><use href="#i-down"/></svg></summary><div>
 <p style="margin:0">Der Sync schreibt <code>items.json</code> (ein Eintrag pro Zeile) und <code>sync.json</code> neben diese Seite. Unbekannte Kategorien oder Typen werden trotzdem angezeigt.</p>
 <ul class="fields">
@@ -400,7 +400,8 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 <li><code>type</code> – paper, leitfaden, vortrag, konferenz, praesentation, notiz</li>
 <li><code>format</code> – pdf, pptx, docx, url, video</li>
 <li><code>category</code> – grundlagen, prompting, agenten, rag, lehre, recht</li>
-<li><code>added</code> / <code>addedBy</code> – wann und von wem abgelegt</li>
+<li><code>added</code> – wann im Hub aufgenommen (bewusst ohne Person)</li>
+<li><code>sourceId</code> / <code>driveUrl</code> – Drive-Datei bzw. Zeile in „Links“</li>
 <li><code>relevance</code> – 3 hoch, 2 mittel, 1 Hintergrund</li>
 <li><code>level</code> – Einstieg, Vertiefung, Expert:innen</li>
 <li><code>event</code> – nur bei Konferenzen: short, start, end, place</li>
@@ -419,8 +420,8 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 .nl p{margin:0;font-size:17px}
 .nlr{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;margin-top:6px}
 .nlr code{background:#fff;color:#000A16;border-radius:999px;min-height:48px;display:flex;align-items:center;padding:0 20px;font:15px Roboto,sans-serif;overflow-x:auto;white-space:nowrap}
-.nlr button{background:#fff;color:var(--or);border:0;border-radius:999px;min-height:48px;font-weight:500;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
-.nlr button:hover{background:#ffe9dc}
+.nlb{background:#fff;color:var(--or);border:0;border-radius:999px;min-height:48px;font-weight:500;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.nlb:hover{background:#ffe9dc}
 @media(max-width:600px){.nlr{grid-template-columns:minmax(0,1fr)}}
 .ft{background:var(--grey);padding-block:44px 36px}
 .fg{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:24px}
@@ -433,8 +434,8 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 </style>
 <section class="nlw" aria-labelledby="nlH"><div class="wrap"><div class="nl">
 <h2 class="disp" id="nlH">Fehlt etwas?</h2>
-<p>Paper gelesen, Vortrag gehört, Konferenz entdeckt? Leg es in den Team-Ordner – morgen früh ist es hier.</p>
-<div class="nlr"><code id="folderPath">Team-Ordner</code><button type="button" id="copyFolder"><svg class="i"><use href="#i-copy"/></svg>Ordnerpfad kopieren</button></div>
+<p>Paper gelesen, Vortrag gehört, Konferenz entdeckt? Leg die Datei in den Drive-Ordner oder trag den Link in die Tabelle „Links“ ein – spätestens nach fünf Stunden ist es hier. Anonym: Niemand sieht, von wem es kommt.</p>
+<div class="nlr"><code id="folderPath">Team-Ordner</code><a id="openFolder" class="nlb" href="#ablauf"><svg class="i"><use href="#i-folder"/></svg>Ordner öffnen</a></div>
 </div></div></section>
 <footer class="ft"><div class="wrap fg">
 <div><a class="brand" href="#top" style="text-decoration:none"><svg class="bm" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#EA580D"/><path d="M40 0h12a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12h-6z" fill="#000A16"/><path d="M27 9Q29.4 29.6 49 32Q29.4 34.4 27 55Q24.6 34.4 5 32Q24.6 29.6 27 9Z" fill="#fff"/><path d="M53 7Q53.7 13.3 59 14Q53.7 14.7 53 21Q52.3 14.7 47 14Q52.3 13.3 53 7Z" fill="#EA580D"/></svg><span><b>KI-Wissenshub</b><small>Ferdinand Porsche FERNFH · Team KI</small></span></a><p class="sub" style="font-size:14px">Interne Wissensbibliothek zu KI in Lehre, Forschung und Verwaltung. Fehler in einer Zusammenfassung? Kurz im Team-Kanal melden.</p></div>
@@ -514,7 +515,7 @@ const evState=e=>{const a=days(pd(e.start),today),b=days(pd(e.end||e.start),toda
 const relMeter=r=>`<span class="rm" role="img" aria-label="Relevanz für die Fernlehre: ${esc(REL[r]||'–')}">${[1,2,3].map(n=>`<i class="${n<=r?'on':''}"></i>`).join('')}</span>`;
 
 const store=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('kihub.v1')||'{}')||{}}catch(e){}return{get:k=>s[k],set:(k,v)=>{s[k]=v;try{localStorage.setItem('kihub.v1',JSON.stringify(s))}catch(e){}}}})();
-const st={q:'',terms:[],cats:new Set(),types:new Set(),rel:new Set(),levels:new Set(),people:new Set(),tags:new Set(),period:0,saved:false,sort:'auto',view:store.get('view')||(innerWidth<600?'list':'grid')};
+const st={q:'',terms:[],cats:new Set(),types:new Set(),rel:new Set(),levels:new Set(),tags:new Set(),period:0,saved:false,sort:'auto',view:store.get('view')||(innerWidth<600?'list':'grid')};
 const saved=new Set(Array.isArray(store.get('saved'))?store.get('saved'):[]);
 let items=[],byId=new Map(),refDate=today,facetEls=[],act=[],openId=null,folder='';
 
@@ -536,7 +537,6 @@ function pass(it,skip){
   if(skip!=='types'&&st.types.size&&!st.types.has(it.type))return false;
   if(skip!=='rel'&&st.rel.size&&!st.rel.has(String(it.relevance)))return false;
   if(skip!=='levels'&&st.levels.size&&!st.levels.has(it.level))return false;
-  if(skip!=='people'&&st.people.size&&!st.people.has(it.addedBy))return false;
   if(skip!=='tags'&&st.tags.size&&![...st.tags].every(t=>it.tags.includes(t)))return false;
   if(skip!=='period'&&st.period&&it._added<refDate-(st.period-1)*DAY)return false;
   if(skip!=='saved'&&st.saved&&!saved.has(it.id))return false;
@@ -553,7 +553,7 @@ function card(it,terms){
 <p class="by">${hl(it.authors,terms)}${y?` · ${esc(y)}`:''}</p>
 <p class="sum">${hl(it.summary,terms)}</p>
 <div class="tags">${it.tags.slice(0,4).map(t=>`<span class="tag">${hl(t,terms)}</span>`).join('')}</div>
-<div class="cf"><span class="cat"><i></i>${esc(catName(it.category))}</span>${meta?`<span>${meta}</span>`:''}<span>${relMeter(it.relevance)}${esc(REL[it.relevance]||'')}</span><span>${icon('i-user')}${esc(short(it.addedBy))} · ${esc(fmtS(it.added))}</span></div>
+<div class="cf"><span class="cat"><i></i>${esc(catName(it.category))}</span>${meta?`<span>${meta}</span>`:''}<span>${relMeter(it.relevance)}${esc(REL[it.relevance]||'')}</span><span>${icon('i-folder')}seit ${esc(fmtS(it.added))}</span></div>
 <span class="arw" aria-hidden="true">${icon('i-right')}</span>
 </article>`;
 }
@@ -562,8 +562,7 @@ const FACETS=[
   {k:'cats',label:'Kategorie',get:it=>it.category,name:catName,dot:true},
   {k:'types',label:'Typ',get:it=>it.type,name:v=>typeInfo(v)[0],ic:v=>typeInfo(v)[1]},
   {k:'rel',label:'Relevanz für die Fernlehre',get:it=>String(it.relevance),name:v=>REL[v]||v,order:['3','2','1'],pill:true},
-  {k:'levels',label:'Niveau',get:it=>it.level,name:v=>v,order:LEVELS,pill:true},
-  {k:'people',label:'Geteilt von',get:it=>it.addedBy,name:v=>v}
+  {k:'levels',label:'Niveau',get:it=>it.level,name:v=>v,order:LEVELS,pill:true}
 ];
 function vals(get,order){const m=new Map();items.forEach(it=>{const v=get(it);if(v!=null&&v!=='')m.set(v,(m.get(v)||0)+1)});return [...m.keys()].sort((a,b)=>order?((order.indexOf(a)+1||99)-(order.indexOf(b)+1||99)):(m.get(b)-m.get(a)||String(a).localeCompare(String(b),'de')))}
 function buildFacets(){
@@ -608,7 +607,7 @@ function render(){
   if(st.q)act.push(['q','',`„${st.q}“`]);
   st.cats.forEach(v=>act.push(['cats',v,catName(v)]));st.types.forEach(v=>act.push(['types',v,typeInfo(v)[0]]));
   st.rel.forEach(v=>act.push(['rel',v,'Relevanz '+(REL[v]||v)]));st.levels.forEach(v=>act.push(['levels',v,v]));
-  st.people.forEach(v=>act.push(['people',v,v]));st.tags.forEach(v=>act.push(['tags',v,'#'+v]));
+  st.tags.forEach(v=>act.push(['tags',v,'#'+v]));
   if(st.period)act.push(['period','',`Letzte ${st.period} Tage`]);if(st.saved)act.push(['saved','','Merkliste']);
   $('#chips').innerHTML=act.map((a,i)=>`<button class="chip" type="button" data-rm="${i}" aria-label="Filter ${esc(a[2])} entfernen">${esc(a[2])}${icon('i-x')}</button>`).join('')+(act.length>1?'<button class="lnk" type="button" data-rm="all">Alle zurücksetzen</button>':'');
   const nf=act.filter(a=>a[0]!=='q').length;$('#fN').textContent=nf?`(${nf})`:'';
@@ -616,10 +615,10 @@ function render(){
   $('#hits').innerHTML=st.q?`${list.length} Treffer · <a href="#bibliothek">zu den Ergebnissen</a>`:'';
   updateFacets();
 }
-function resetAll(){['cats','types','rel','levels','people','tags'].forEach(k=>st[k].clear());st.period=0;st.saved=false;setQ('')}
+function resetAll(){['cats','types','rel','levels','tags'].forEach(k=>st[k].clear());st.period=0;st.saved=false;setQ('')}
 function setQ(v){st.q=v;document.querySelectorAll('input.q').forEach(i=>{if(i.value!==v)i.value=v});render()}
 
-function mini(it){const [tl,ti]=typeInfo(it.type);return `<article class="nw c-${cls(it.category)}" data-open="${esc(it.id)}"><div class="nt">${icon(ti)}<span class="dp">${esc(dmy(it.added))}</span></div><div class="nb"><div><span class="lab">${esc(tl)}</span></div><h3><a href="#e-${esc(it.id)}">${esc(it.title)}</a></h3><p class="by">${esc(short(it.addedBy))} · ${esc(ago(it.added))}</p></div></article>`}
+function mini(it){const [tl,ti]=typeInfo(it.type);return `<article class="nw c-${cls(it.category)}" data-open="${esc(it.id)}"><div class="nt">${icon(ti)}<span class="dp">${esc(dmy(it.added))}</span></div><div class="nb"><div><span class="lab">${esc(tl)}</span></div><h3><a href="#e-${esc(it.id)}">${esc(it.title)}</a></h3><p class="by">Hinzugefügt ${esc(ago(it.added))}</p></div></article>`}
 function renderNew(){
   const n=items.filter(i=>i._new).sort((a,b)=>b._added-a._added);
   $('#newTrack').innerHTML=n.length?n.map(mini).join(''):'<p class="empty">In den letzten sieben Tagen ist nichts Neues im Ordner gelandet.</p>';
@@ -630,7 +629,7 @@ function bars(el,rows,max,key){el.innerHTML=rows.map(([v,l,n])=>`<button type="b
 function renderOverview(){
   const cnt=g=>{const m=new Map();items.forEach(it=>{const v=g(it);m.set(v,(m.get(v)||0)+1)});return m};
   const c=[...cnt(i=>i.category)].sort((a,b)=>b[1]-a[1]);bars($('#ovCats'),c.map(([v,n])=>[v,catName(v),n]),c[0]?.[1]||1,'cats');
-  const p=[...cnt(i=>i.addedBy)].sort((a,b)=>b[1]-a[1]);bars($('#ovPeople'),p.map(([v,n])=>[v,v,n]),p[0]?.[1]||1,'people');
+  const p=[...cnt(i=>i.type)].sort((a,b)=>b[1]-a[1]);bars($('#ovPeople'),p.map(([v,n])=>[v,typeInfo(v)[0],n]),p[0]?.[1]||1,'types');
   const m=[...cnt(i=>ymd(i._added).slice(0,7))].sort((a,b)=>a[0].localeCompare(b[0])).slice(-6);
   bars($('#ovMonths'),m.map(([v,n])=>[v,pd(v+'-01').toLocaleDateString('de-AT',{month:'long',year:'numeric'}),n]),Math.max(1,...m.map(x=>x[1])),'');
   $('#quickCats').innerHTML=c.map(([v,n])=>`<button type="button" data-filter="cats:${esc(v)}" aria-pressed="false">${esc(catName(v))} · ${n}</button>`).join('');
@@ -653,12 +652,12 @@ function openItem(it){
   openId=it.id;
   const [tl]=typeInfo(it.type),y=String(it.published||'').slice(0,4);
   const sim=items.filter(o=>o!==it).map(o=>[o,o.tags.filter(t=>it.tags.includes(t)).length*2+(o.category===it.category?1:0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,3);
-  const facts=[['Typ',tl],['Format',FMT[it.format]||it.format],['Niveau',it.level],[it.type==='vortrag'?'Dauer':'Lesezeit',it.minutes?`${it.minutes} Minuten`:''],['Erschienen',fmtD(it.published)],['Geteilt von',it.addedBy],['Im Ordner seit',fmtD(it.added)],['Datei',it.file]].filter(f=>f[1]);
+  const facts=[['Typ',tl],['Format',FMT[it.format]||it.format],['Niveau',it.level],[it.type==='vortrag'?'Dauer':'Lesezeit',it.minutes?`${it.minutes} Minuten`:''],['Erschienen',fmtD(it.published)],['Im Hub seit',fmtD(it.added)],['Datei',it.file]].filter(f=>f[1]);
   let ev='';if(it.event){const [lab]=evState(it.event),d=pd(it.event.start);ev=`<div class="evbox"><b>${d.getDate()}.</b><div><strong>${esc(evRange(it.event))}</strong><br>${icon('i-pin')} ${esc(it.event.place||'')}</div><span class="cd">${esc(lab)}</span></div>`}
   $('#dlg').className='c-'+cls(it.category);
   $('#dBody').innerHTML=`<div class="dhd"><div class="dtop"><span class="lab">${esc(tl)}</span>${it.format?`<span class="fmt">${esc(FMT[it.format]||it.format)}</span>`:''}<span class="dcat"><i></i>${esc(catName(it.category))}</span>${it._new?'<span class="new">Neu</span>':''}<button class="xbtn" type="button" id="dClose" aria-label="Schließen">${icon('i-x')}</button></div>
 <h2 id="dTitle">${esc(it.title)}</h2><p class="by">${esc(it.authors)}${it.source?` · ${esc(it.source)}`:''}${y&&!String(it.source||'').includes(y)?` · ${esc(y)}`:''}</p>
-<div class="acts">${it.url&&/^https?:\/\//.test(it.url)?`<a class="btn bk" href="${esc(it.url)}" target="_blank" rel="noopener">Quelle öffnen ${icon('i-ext')}</a>`:''}${it.file?`<button class="btn" type="button" data-copy="path">${icon('i-folder')}Ordnerpfad kopieren</button>`:''}<button class="btn" type="button" data-copy="cite">${icon('i-copy')}Zitat kopieren</button>${starBtn(it,true)}</div></div>
+<div class="acts">${it.url&&/^https?:\/\//.test(it.url)?`<a class="btn bk" href="${esc(it.url)}" target="_blank" rel="noopener">Quelle öffnen ${icon('i-ext')}</a>`:''}${it.driveUrl&&/^https:\/\/(drive|docs)\.google\.com\//.test(it.driveUrl)?`<a class="btn" href="${esc(it.driveUrl)}" target="_blank" rel="noopener">${icon('i-folder')}Im Drive öffnen</a>`:it.file?`<button class="btn" type="button" data-copy="path">${icon('i-folder')}Dateiname kopieren</button>`:''}<button class="btn" type="button" data-copy="cite">${icon('i-copy')}Zitat kopieren</button>${starBtn(it,true)}</div></div>
 <div class="dbd"><h3>Kurz gesagt</h3><p>${esc(it.summary)}</p>
 ${it.takeaways?.length?`<h3>Das Wichtigste</h3><ul class="tk">${it.takeaways.map(t=>`<li><span class="o">${icon('i-check')}</span><span>${esc(t)}</span></li>`).join('')}</ul>`:''}
 ${ev}
@@ -710,7 +709,6 @@ const tr=$('#newTrack'),stepN=d=>tr.scrollBy({left:d*Math.max(280,tr.clientWidth
 $('#prevN').addEventListener('click',()=>stepN(-1));$('#nextN').addEventListener('click',()=>stepN(1));
 tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')stepN(1);if(e.key==='ArrowLeft')stepN(-1)});
 $('#copyJson').addEventListener('click',()=>copy($('#jsonEx').textContent,'Beispiel kopiert'));
-$('#copyFolder').addEventListener('click',()=>copy(folder||'Team-Ordner','Ordnerpfad kopiert'));
 const logo=new Image();logo.onload=()=>{const b=$('#brand span');b.insertAdjacentHTML('afterbegin','<img src="logo.svg" alt="Ferdinand Porsche FERNFH">');b.querySelector('small').textContent='KI-Wissenshub · Team KI';b.querySelector('b').remove()};logo.src='logo.svg';
 
 async function load(){
@@ -719,16 +717,16 @@ async function load(){
     if(!a.ok)throw new Error(a.status);
     const raw=await a.json();const sync=b&&b.ok?await b.json().catch(()=>({})):{};
     const ls=sync.lastScan?new Date(sync.lastScan):null;
-    folder=sync.source||'';if(folder)$('#folderPath').textContent=folder;
+    folder=sync.source||'';if(folder)$('#folderPath').textContent=folder;if(/^https:\/\/drive\.google\.com\//.test(sync.folderUrl||'')){const o=$('#openFolder');o.href=sync.folderUrl;o.target='_blank';o.rel='noopener'}
     if(ls&&!isNaN(ls)){refDate=new Date(ls.getFullYear(),ls.getMonth(),ls.getDate());$('#syncTxt').textContent=`Ordner-Sync aktiv · zuletzt geprüft ${ls.toLocaleDateString('de-AT',{day:'numeric',month:'short'})}, ${ls.toLocaleTimeString('de-AT',{hour:'2-digit',minute:'2-digit'})}`}
     else $('#syncTxt').textContent='Ordner-Sync noch nicht eingerichtet';
     items=(Array.isArray(raw)?raw:[]).filter(x=>x&&x.id&&x.title).map(x=>{
       const it={...x,tags:Array.isArray(x.tags)?x.tags.map(String):[],takeaways:Array.isArray(x.takeaways)?x.takeaways.map(String):[],relevance:+x.relevance||0};
       it._added=pd(it.added);it._new=it._added>=refDate-6*DAY;
-      it._h={t:norm(it.title),g:norm(it.tags.join(' ')),a:norm(`${it.authors||''} ${it.addedBy||''}`),s:norm(it.summary),k:norm(`${it.takeaways.join(' ')} ${it.relevanceNote||''} ${it.source||''} ${catName(it.category)} ${typeInfo(it.type)[0]}`)};
+      it._h={t:norm(it.title),g:norm(it.tags.join(' ')),a:norm(it.authors),s:norm(it.summary),k:norm(`${it.takeaways.join(' ')} ${it.relevanceNote||''} ${it.source||''} ${catName(it.category)} ${typeInfo(it.type)[0]}`)};
       return it});
     byId=new Map(items.map(i=>[i.id,i]));
-    $('#sTotal').textContent=items.length;$('#sNew').textContent=items.filter(i=>i._new).length;$('#sPeople').textContent=new Set(items.map(i=>i.addedBy).filter(Boolean)).size;
+    $('#sTotal').textContent=items.length;$('#sNew').textContent=items.filter(i=>i._new).length;$('#sPeople').textContent=items.filter(i=>i.relevance===3).length;
     $('#savedN').textContent=[...saved].filter(id=>byId.has(id)).length;
     const ex=items.find(i=>i.type==='paper')||items[0];if(ex){const c={};Object.keys(ex).filter(k=>!k.startsWith('_')).forEach(k=>c[k]=ex[k]);$('#jsonEx').textContent=JSON.stringify(c,null,2)}
     buildFacets();renderOverview();renderEvents();renderNew();setView(st.view);route();
