@@ -389,7 +389,7 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 <h2 class="sh" id="aH">Dein Weg in den Hub – ganz ohne Pflegeaufwand.</h2>
 <p class="sub" style="color:var(--ink)">Niemand muss hier etwas eintragen. Wer etwas Spannendes findet, legt es in den Drive-Ordner – den Rest erledigt der Sync, viermal am Tag.</p>
 <div class="acc">
-<details><summary>1. Ablegen<svg class="i"><use href="#i-down"/></svg></summary><div>PDF, PowerPoint, Word oder Google Docs/Slides in den Drive-Ordner <code>ai-smart-hub</code> ziehen. Links – Websites, Artikel, Videos, Konferenzen – kommen als eigene Zeile in die Tabelle <code>Links</code> im selben Ordner: URL in Spalte A, optional eine Notiz in Spalte B. Zugriff hat nur die freigegebene Gruppe.</div></details>
+<details><summary>1. Ablegen<svg class="i"><use href="#i-down"/></svg></summary><div>PDF, PowerPoint, Word oder Google Docs/Slides in den gemeinsamen Team-Ordner legen. Links – Websites, Artikel, Videos, Konferenzen – kommen als eigene Zeile in die Links-Tabelle im selben Ordner: URL in Spalte A, optional eine Notiz in Spalte B. Der Ordner ist nicht öffentlich; Zugang hat nur eine freigegebene Gruppe.</div></details>
 <details><summary>2. Erkennen<svg class="i"><use href="#i-down"/></svg></summary><div>Ein geplanter Sync prüft den Ordner viermal täglich und findet neue, geänderte oder gelöschte Dateien und Links. Bereits bekannte Inhalte werden nicht doppelt aufgenommen.</div></details>
 <details><summary>3. Lesen & ordnen<svg class="i"><use href="#i-down"/></svg></summary><div>Claude liest jeden Inhalt und schreibt Kurzfassung und Kernaussagen. Dazu vergibt es Kategorie, Tags, Niveau und eine Einschätzung, wie relevant der Inhalt für unsere Fernlehre ist.</div></details>
 <details><summary>4. Teilen – anonym<svg class="i"><use href="#i-down"/></svg></summary><div>Der Eintrag erscheint hier mit „Neu“-Markierung, ist durchsuchbar und lässt sich auf die eigene Merkliste setzen. Der Hub speichert und zeigt nicht, wer etwas abgelegt oder empfohlen hat.</div></details>
@@ -401,7 +401,7 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 <li><code>format</code> – pdf, pptx, docx, url, video</li>
 <li><code>category</code> – grundlagen, prompting, agenten, rag, lehre, recht</li>
 <li><code>added</code> – wann im Hub aufgenommen (bewusst ohne Person)</li>
-<li><code>sourceId</code> / <code>driveUrl</code> – Drive-Datei bzw. Zeile in „Links“</li>
+<li><code>sourceId</code> – interne Kennung der Quelle (wird nicht angezeigt)</li>
 <li><code>relevance</code> – 3 hoch, 2 mittel, 1 Hintergrund</li>
 <li><code>level</code> – Einstieg, Vertiefung, Expert:innen</li>
 <li><code>event</code> – nur bei Konferenzen: short, start, end, place</li>
@@ -434,8 +434,7 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 </style>
 <section class="nlw" aria-labelledby="nlH"><div class="wrap"><div class="nl">
 <h2 class="disp" id="nlH">Fehlt etwas?</h2>
-<p>Paper gelesen, Vortrag gehört, Konferenz entdeckt? Leg die Datei in den Drive-Ordner oder trag den Link in die Tabelle „Links“ ein – spätestens nach fünf Stunden ist es hier. Anonym: Niemand sieht, von wem es kommt.</p>
-<div class="nlr"><code id="folderPath">Team-Ordner</code><a id="openFolder" class="nlb" href="#ablauf"><svg class="i"><use href="#i-folder"/></svg>Ordner öffnen</a></div>
+<p>Paper gelesen, Vortrag gehört, Konferenz entdeckt? Leg es in unseren gemeinsamen Team-Ordner – spätestens nach fünf Stunden ist es hier. Anonym: Niemand sieht, von wem es kommt. Noch keinen Zugang? Melde dich beim Team KI.</p>
 </div></div></section>
 <footer class="ft"><div class="wrap fg">
 <div><a class="brand" href="#top" style="text-decoration:none"><svg class="bm" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#EA580D"/><path d="M40 0h12a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12h-6z" fill="#000A16"/><path d="M27 9Q29.4 29.6 49 32Q29.4 34.4 27 55Q24.6 34.4 5 32Q24.6 29.6 27 9Z" fill="#fff"/><path d="M53 7Q53.7 13.3 59 14Q53.7 14.7 53 21Q52.3 14.7 47 14Q52.3 13.3 53 7Z" fill="#EA580D"/></svg><span><b>KI-Wissenshub</b><small>Ferdinand Porsche FERNFH · Team KI</small></span></a><p class="sub" style="font-size:14px">Interne Wissensbibliothek zu KI in Lehre, Forschung und Verwaltung. Fehler in einer Zusammenfassung? Kurz im Team-Kanal melden.</p></div>
@@ -443,7 +442,7 @@ pre{overflow-x:auto;background:#000A16;color:#f4f5f7;padding:16px;font-size:13px
 <div><h4>Themen</h4><ul id="ftCats"></ul></div>
 <div><h4>FERNFH</h4><ul><li><a href="https://www.fernfh.ac.at/" target="_blank" rel="noopener">fernfh.ac.at</a></li><li><a href="https://www.fernfh.ac.at/aktuelles/" target="_blank" rel="noopener">Aktuelles</a></li></ul></div>
 </div></footer>
-<div class="fb"><div class="wrap"><span>KI-Wissenshub · Team KI · intern</span><span>Gestaltung angelehnt an das Erscheinungsbild der Ferdinand Porsche FERNFH</span></div></div>
+<div class="fb"><div class="wrap"><span>KI-Wissenshub · Team KI · intern</span></div></div>
 
 <style>
 dialog{border:0;padding:0;width:min(820px,calc(100% - 32px));max-height:calc(100% - 48px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px #000a}
@@ -517,7 +516,7 @@ const relMeter=r=>`<span class="rm" role="img" aria-label="Relevanz für die Fer
 const store=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('kihub.v1')||'{}')||{}}catch(e){}return{get:k=>s[k],set:(k,v)=>{s[k]=v;try{localStorage.setItem('kihub.v1',JSON.stringify(s))}catch(e){}}}})();
 const st={q:'',terms:[],cats:new Set(),types:new Set(),rel:new Set(),levels:new Set(),tags:new Set(),period:0,saved:false,sort:'auto',view:store.get('view')||(innerWidth<600?'list':'grid')};
 const saved=new Set(Array.isArray(store.get('saved'))?store.get('saved'):[]);
-let items=[],byId=new Map(),refDate=today,facetEls=[],act=[],openId=null,folder='';
+let items=[],byId=new Map(),refDate=today,facetEls=[],act=[],openId=null;
 
 const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2200)};
 const copy=(text,msg)=>{try{navigator.clipboard.writeText(text).then(()=>toast(msg),()=>toast('Kopieren wurde vom Browser blockiert'))}catch(e){toast('Kopieren wurde vom Browser blockiert')}};
@@ -657,7 +656,7 @@ function openItem(it){
   $('#dlg').className='c-'+cls(it.category);
   $('#dBody').innerHTML=`<div class="dhd"><div class="dtop"><span class="lab">${esc(tl)}</span>${it.format?`<span class="fmt">${esc(FMT[it.format]||it.format)}</span>`:''}<span class="dcat"><i></i>${esc(catName(it.category))}</span>${it._new?'<span class="new">Neu</span>':''}<button class="xbtn" type="button" id="dClose" aria-label="Schließen">${icon('i-x')}</button></div>
 <h2 id="dTitle">${esc(it.title)}</h2><p class="by">${esc(it.authors)}${it.source?` · ${esc(it.source)}`:''}${y&&!String(it.source||'').includes(y)?` · ${esc(y)}`:''}</p>
-<div class="acts">${it.url&&/^https?:\/\//.test(it.url)?`<a class="btn bk" href="${esc(it.url)}" target="_blank" rel="noopener">Quelle öffnen ${icon('i-ext')}</a>`:''}${it.driveUrl&&/^https:\/\/(drive|docs)\.google\.com\//.test(it.driveUrl)?`<a class="btn" href="${esc(it.driveUrl)}" target="_blank" rel="noopener">${icon('i-folder')}Im Drive öffnen</a>`:it.file?`<button class="btn" type="button" data-copy="path">${icon('i-folder')}Dateiname kopieren</button>`:''}<button class="btn" type="button" data-copy="cite">${icon('i-copy')}Zitat kopieren</button>${starBtn(it,true)}</div></div>
+<div class="acts">${it.url&&/^https?:\/\//.test(it.url)?`<a class="btn bk" href="${esc(it.url)}" target="_blank" rel="noopener">Quelle öffnen ${icon('i-ext')}</a>`:''}${it.file?`<button class="btn" type="button" data-copy="path">${icon('i-folder')}Dateiname kopieren</button>`:''}<button class="btn" type="button" data-copy="cite">${icon('i-copy')}Zitat kopieren</button>${starBtn(it,true)}</div></div>
 <div class="dbd"><h3>Kurz gesagt</h3><p>${esc(it.summary)}</p>
 ${it.takeaways?.length?`<h3>Das Wichtigste</h3><ul class="tk">${it.takeaways.map(t=>`<li><span class="o">${icon('i-check')}</span><span>${esc(t)}</span></li>`).join('')}</ul>`:''}
 ${ev}
@@ -717,7 +716,7 @@ async function load(){
     if(!a.ok)throw new Error(a.status);
     const raw=await a.json();const sync=b&&b.ok?await b.json().catch(()=>({})):{};
     const ls=sync.lastScan?new Date(sync.lastScan):null;
-    folder=sync.source||'';if(folder)$('#folderPath').textContent=folder;if(/^https:\/\/drive\.google\.com\//.test(sync.folderUrl||'')){const o=$('#openFolder');o.href=sync.folderUrl;o.target='_blank';o.rel='noopener'}
+    
     if(ls&&!isNaN(ls)){refDate=new Date(ls.getFullYear(),ls.getMonth(),ls.getDate());$('#syncTxt').textContent=`Ordner-Sync aktiv · zuletzt geprüft ${ls.toLocaleDateString('de-AT',{day:'numeric',month:'short'})}, ${ls.toLocaleTimeString('de-AT',{hour:'2-digit',minute:'2-digit'})}`}
     else $('#syncTxt').textContent='Ordner-Sync noch nicht eingerichtet';
     items=(Array.isArray(raw)?raw:[]).filter(x=>x&&x.id&&x.title).map(x=>{

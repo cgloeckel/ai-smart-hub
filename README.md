@@ -52,7 +52,6 @@ python3 -m http.server 8000
   "published": "2025-06",
   "added": "2026-12-09",
   "sourceId": "Drive-Datei-ID oder link:<URL>",
-  "driveUrl": "https://drive.google.com/…",
   "url": "https://…",
   "file": "Dateiname.pdf",
   "summary": "2–3 Sätze Kurzfassung",
@@ -85,7 +84,7 @@ Angelehnt an das Erscheinungsbild von [fernfh.ac.at](https://www.fernfh.ac.at/):
 
 ## Ordner-Sync
 
-- **Quelle:** Google-Drive-Ordner `ai-smart-hub` (nur für eine freigegebene Gruppe). Dateien direkt in den Ordner, Links als Zeile in der Tabelle `Links` (URL in Spalte A, optional Notiz in Spalte B).
+- **Quelle:** nicht öffentlicher Google-Drive-Ordner, den nur eine freigegebene Gruppe befüllen kann. Dateien direkt in den Ordner, Links als Zeile in einer Links-Tabelle (URL in Spalte A, optional Notiz in Spalte B). Ordner-Links oder -IDs werden auf der Seite und in den Daten nicht veröffentlicht.
 - **Takt:** viermal täglich als geplante Aufgabe in Claude.
 - **Ablauf:** neue/geänderte Dateien und Links lesen → Kurzfassung, Kernaussagen, Kategorie, Tags, Niveau, Relevanz → `items.json` und `sync.json` aktualisieren → Claude-Seite und dieses Repo aktualisieren. Gelöschte Dateien/Links verschwinden aus dem Hub.
 
